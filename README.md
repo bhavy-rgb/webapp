@@ -11,6 +11,8 @@ npm install        # installs client + server workspaces
 cp .env.example .env   # then edit JWT_SECRET
 npm run dev        # runs server (:3001) + client (:5173) together
 ```
+here ur link guys to play :=
+https://chessify-web.onrender.com/login
 
  create an account, and head to **Training**.
 
